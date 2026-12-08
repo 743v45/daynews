@@ -1,0 +1,1244 @@
+[
+  {
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "link": "https://zhoujingyu.com/nedo/",
+    "description": "Article URL: https://zhoujingyu.com/nedo/\nComments URL: https://news.ycombinator.com/item?id=50803387\nPoints: 77\n# Comments: 10",
+    "pubDate": "Tue, 08 Dec 2026 02:03:23 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://zhoujingyu.com/nedo/\nComments URL: https://news.ycombinator.com/item?id=50803387\nPoints: 77\n# Comments: 10"
+  },
+  {
+    "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+    "link": "https://postbirdapp.com/",
+    "description": "Article URL: https://postbirdapp.com/\nComments URL: https://news.ycombinator.com/item?id=50803342\nPoints: 45\n# Comments: 8",
+    "pubDate": "Tue, 08 Dec 2026 01:55:52 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://postbirdapp.com/\nComments URL: https://news.ycombinator.com/item?id=50803342\nPoints: 45\n# Comments: 8"
+  },
+  {
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "description": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/\nComments URL: https://news.ycombinator.com/item?id=50803268\nPoints: 189\n# Comments: 93",
+    "pubDate": "Tue, 08 Dec 2026 01:43:08 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/\nComments URL: https://ne"
+  },
+  {
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "link": "https://mrbruh.com/zoom/",
+    "description": "Article URL: https://mrbruh.com/zoom/\nComments URL: https://news.ycombinator.com/item?id=50803168\nPoints: 131\n# Comments: 17",
+    "pubDate": "Tue, 08 Dec 2026 01:32:55 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://mrbruh.com/zoom/\nComments URL: https://news.ycombinator.com/item?id=50803168\nPoints: 131\n# Comments: 17"
+  },
+  {
+    "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+    "link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+    "description": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.\n\nComments URL: https://news.ycombinator.com/item?id=50802686\nPoints: 64\n# Comments: 23",
+    "pubDate": "Tue, 08 Dec 2026 00:30:19 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into t"
+  },
+  {
+    "title": "Beyond the Theorem Economy",
+    "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "description": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, witho",
+    "pubDate": "Mon, 07 Dec 2026 23:56:19 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-ec"
+  },
+  {
+    "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+    "link": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+    "description": "Article URL: https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/\nComments URL: https://news.ycombinator.com/item?id=50802361\nPoints: 23\n# Comments: 15",
+    "pubDate": "Mon, 07 Dec 2026 23:50:44 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/\nComments URL: https://news.ycombinator.co"
+  },
+  {
+    "title": "Let's Make a Theremin",
+    "link": "https://blog.coredump.cx/p/lets-make-a-theremin",
+    "description": "Article URL: https://blog.coredump.cx/p/lets-make-a-theremin\nComments URL: https://news.ycombinator.com/item?id=50802312\nPoints: 31\n# Comments: 8",
+    "pubDate": "Mon, 07 Dec 2026 23:45:13 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://blog.coredump.cx/p/lets-make-a-theremin\nComments URL: https://news.ycombinator.com/item?id=50802312\nPoints: 31\n# Comments: 8"
+  },
+  {
+    "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+    "link": "https://getfrostbyte.dev/?via=hn",
+    "description": "Hi HN! I'm Thomas.I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem.Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me ra",
+    "pubDate": "Mon, 07 Dec 2026 23:38:36 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Hi HN! I'm Thomas.I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, "
+  },
+  {
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "description": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\nComments URL: https://news.ycombinator.com/item?id=50800830\nPoints: 230\n# Comments: 67",
+    "pubDate": "Mon, 07 Dec 2026 21:20:41 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\nComments URL: https:"
+  },
+  {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "description": "https://agus.red/writeups/tcp-port-hijack/\n\nComments URL: https://news.ycombinator.com/item?id=50800677\nPoints: 541\n# Comments: 121",
+    "pubDate": "Mon, 07 Dec 2026 21:06:26 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "https://agus.red/writeups/tcp-port-hijack/\n\nComments URL: https://news.ycombinator.com/item?id=50800677\nPoints: 541\n# Comments: 121"
+  },
+  {
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "link": "https://cohere.com/blog/transcribe-2",
+    "description": "Article URL: https://cohere.com/blog/transcribe-2\nComments URL: https://news.ycombinator.com/item?id=50799662\nPoints: 332\n# Comments: 100",
+    "pubDate": "Mon, 07 Dec 2026 19:49:54 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://cohere.com/blog/transcribe-2\nComments URL: https://news.ycombinator.com/item?id=50799662\nPoints: 332\n# Comments: 100"
+  },
+  {
+    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "link": "https://defyallchallenges.com/",
+    "description": "Article URL: https://defyallchallenges.com/\nComments URL: https://news.ycombinator.com/item?id=50799160\nPoints: 279\n# Comments: 65",
+    "pubDate": "Mon, 07 Dec 2026 19:11:24 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://defyallchallenges.com/\nComments URL: https://news.ycombinator.com/item?id=50799160\nPoints: 279\n# Comments: 65"
+  },
+  {
+    "title": "Thank You HN: Six Years of Mathematics",
+    "link": "https://news.ycombinator.com/item?id=50798828",
+    "description": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.One module led to another and earlier this year I completed my Master's in Mathematics with Distinction.I've written a blog post about my experien",
+    "pubDate": "Mon, 07 Dec 2026 18:46:09 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Mi"
+  },
+  {
+    "title": "Ask HN: Is learning a waste of time?",
+    "link": "https://news.ycombinator.com/item?id=50797973",
+    "description": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes.They came back 5 minutes later with said clone, and although it was extremely broken and",
+    "pubDate": "Mon, 07 Dec 2026 17:37:36 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had "
+  },
+  {
+    "title": "They are vibecoding in the field",
+    "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "description": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/\nComments URL: https://news.ycombinator.com/item?id=50797510\nPoints: 516\n# Comments: 291",
+    "pubDate": "Mon, 07 Dec 2026 17:00:54 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/\nComments URL: https://news.ycombinator.com/item?id=50797510\nPoints: 516\n# Commen"
+  },
+  {
+    "title": "GitHub needs collective moderation primitives",
+    "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "description": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives\nComments URL: https://news.ycombinator.com/item?id=50797440\nPoints: 199\n# Comments: 108",
+    "pubDate": "Mon, 07 Dec 2026 16:54:26 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives\nComments URL: https://news.ycombinator.com/item?id=50"
+  },
+  {
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "description": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap\nComments URL: https://news.ycombinator.com/item?id=50797321\nPoints: 338\n# Comments: 198",
+    "pubDate": "Mon, 07 Dec 2026 16:44:34 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap\nComments URL: https://news.ycombinator.com/item?id=5079732"
+  },
+  {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "link": "https://news.ycombinator.com/item?id=50796504",
+    "description": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project management frameworks, s",
+    "pubDate": "Mon, 07 Dec 2026 15:39:06 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opin"
+  },
+  {
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "description": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/\nComments URL: https://news.ycombinator.com/item?id=50796259\nPoints: 194\n# Comments: 74",
+    "pubDate": "Mon, 07 Dec 2026 15:19:41 +0000",
+    "source": "Hacker News",
+    "category": "科技",
+    "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/\nComments URL: https://news.ycombinator.com/it"
+  },
+  {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "pubDate": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+  },
+  {
+    "title": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "pubDate": "Mon, 07 Dec 2026 21:23:35 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "pubDate": "Mon, 07 Dec 2026 20:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+  },
+  {
+    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+    "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+    "description": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+    "pubDate": "Mon, 07 Dec 2026 19:56:22 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed."
+  },
+  {
+    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+    "description": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+    "pubDate": "Mon, 07 Dec 2026 18:39:09 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities ac"
+  },
+  {
+    "title": "Bezos&#8217; Blue Origin raises $10B from a who&#8217;s who of Silicon Valley and Wall Street",
+    "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "description": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+    "pubDate": "Mon, 07 Dec 2026 18:37:57 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment ba"
+  },
+  {
+    "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+    "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+    "description": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+    "pubDate": "Mon, 07 Dec 2026 17:00:03 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has"
+  },
+  {
+    "title": "Reddit tightens teens&#8217; access to chat, mature content, and more",
+    "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+    "description": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+    "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent th"
+  },
+  {
+    "title": "Kindle books are getting their own version of a director’s commentary with &#8216;Author Notes&#8217;",
+    "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+    "description": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+    "pubDate": "Mon, 07 Dec 2026 16:46:51 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books."
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "pubDate": "Mon, 07 Dec 2026 15:47:33 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep e"
+  },
+  {
+    "title": "The New York Times is acquiring Letterboxd for $330M",
+    "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+    "description": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+    "pubDate": "Mon, 07 Dec 2026 14:35:25 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is toda"
+  },
+  {
+    "title": "DoorDash data breach leaks over 273M users&#8217; addresses",
+    "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+    "description": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+    "pubDate": "Mon, 07 Dec 2026 14:33:53 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numb"
+  },
+  {
+    "title": "LG&#8217;s battery business resumes partial production after cyberattack",
+    "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+    "description": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+    "pubDate": "Mon, 07 Dec 2026 14:18:44 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown."
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "pubDate": "Mon, 07 Dec 2026 14:09:15 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+  },
+  {
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+  },
+  {
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "description": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+  },
+  {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "pubDate": "Sun, 06 Dec 2026 21:42:49 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+  },
+  {
+    "title": "&#8216;SNL&#8217; lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "description": "This was probably inevitable.",
+    "pubDate": "Sun, 06 Dec 2026 21:03:40 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "This was probably inevitable."
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "pubDate": "Sun, 06 Dec 2026 20:29:22 +0000",
+    "source": "TechCrunch",
+    "category": "科技",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+  },
+  {
+    "title": "NASA&#039;s Roman telescope opens its eyes to an infinitude of galactic wonders",
+    "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+    "description": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+    "pubDate": "Tue, 08 Dec 2026 02:25:21 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "\"I think you'll just be left in a state of wonder at what is out there.\""
+  },
+  {
+    "title": "Recovered files expose years of bar exam tampering in Arkansas",
+    "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+    "description": "Alleged tampering went on for 5 years.",
+    "pubDate": "Mon, 07 Dec 2026 22:30:19 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Alleged tampering went on for 5 years."
+  },
+  {
+    "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+    "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+    "description": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+    "pubDate": "Mon, 07 Dec 2026 22:07:54 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%."
+  },
+  {
+    "title": "California orders wireless carriers to publish accurate signal strength maps",
+    "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+    "description": "AT&#038;T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+    "pubDate": "Mon, 07 Dec 2026 21:41:12 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "AT&#038;T, Verizon, and T-Mobile want to keep their internal coverage data secret."
+  },
+  {
+    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+    "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+    "description": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+    "pubDate": "Mon, 07 Dec 2026 19:02:43 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
+  },
+  {
+    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+    "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "description": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+    "pubDate": "Mon, 07 Dec 2026 17:52:54 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient."
+  },
+  {
+    "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+    "link": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+    "description": "The 2026 season delivered some good racing despite flawed technical regulations.",
+    "pubDate": "Mon, 07 Dec 2026 17:17:43 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "The 2026 season delivered some good racing despite flawed technical regulations."
+  },
+  {
+    "title": "Ars Live: How to make sure AI benefits society",
+    "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+    "pubDate": "Mon, 07 Dec 2026 16:00:39 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+  },
+  {
+    "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+    "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+    "description": "The new GT-S is more performance-focused than the Grand Touring.",
+    "pubDate": "Mon, 07 Dec 2026 15:15:45 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "The new GT-S is more performance-focused than the Grand Touring."
+  },
+  {
+    "title": "A love letter to arcades: How I helped make Arcade Dreams",
+    "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+    "description": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+    "pubDate": "Mon, 07 Dec 2026 14:37:31 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games."
+  },
+  {
+    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+    "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+    "description": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+    "pubDate": "Mon, 07 Dec 2026 14:27:44 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+  },
+  {
+    "title": "SpaceX and Tesla abandon merger, can&#039;t agree on how much Tesla is worth",
+    "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+    "description": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+    "pubDate": "Mon, 07 Dec 2026 13:20:40 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not."
+  },
+  {
+    "title": "It&#039;s been a long wait, but here&#039;s the Beyond the Spider-Verse trailer",
+    "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+    "description": "“You always gotta make a choice, Miles, or the choice will make you.”",
+    "pubDate": "Mon, 07 Dec 2026 12:18:49 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "“You always gotta make a choice, Miles, or the choice will make you.”"
+  },
+  {
+    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+    "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+    "description": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+    "pubDate": "Sun, 06 Dec 2026 17:29:12 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "\"We will transform you from tools of the military into symbols of prosperity.\""
+  },
+  {
+    "title": "Steam&#039;s canceled Next Fest leaves indie developers scrambling to survive",
+    "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "description": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+    "pubDate": "Sun, 06 Dec 2026 12:15:42 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\""
+  },
+  {
+    "title": "US official: China tested a new kind of space weapon nobody else has",
+    "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "description": "\"China appears to have done something the United States has not done.\"",
+    "pubDate": "Sat, 05 Dec 2026 20:24:32 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "\"China appears to have done something the United States has not done.\""
+  },
+  {
+    "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+    "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+    "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+    "pubDate": "Sat, 05 Dec 2026 12:00:40 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies."
+  },
+  {
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
+    "pubDate": "Fri, 04 Dec 2026 22:52:03 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Large companies must offer a real person within 15 minutes or schedule a call."
+  },
+  {
+    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+    "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+    "description": "LA used 100+ people and 2 helicopters in search for man.",
+    "pubDate": "Fri, 04 Dec 2026 22:14:15 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "LA used 100+ people and 2 helicopters in search for man."
+  },
+  {
+    "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+    "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+    "description": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+    "pubDate": "Fri, 04 Dec 2026 21:12:07 +0000",
+    "source": "Ars Technica",
+    "category": "科技",
+    "summary": "Jensen Huang wants to believe Nvidia did nothing wrong."
+  },
+  {
+    "title": "Watch: What we know about UK's under-16s social media ban",
+    "link": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+    "description": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.",
+    "pubDate": "Mon, 07 Dec 2026 22:27:46 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027."
+  },
+  {
+    "title": "Girl awarded George Cross for heroism during Southport attack",
+    "link": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+    "description": "The girl will become only the second child to be awarded the UK's highest civilian bravery award.",
+    "pubDate": "Tue, 08 Dec 2026 00:56:17 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "The girl will become only the second child to be awarded the UK's highest civilian bravery award."
+  },
+  {
+    "title": "Is Burnham on track to meet target of ending rough sleeping by Christmas?",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+    "description": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.",
+    "pubDate": "Tue, 08 Dec 2026 06:30:34 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face."
+  },
+  {
+    "title": "AI told the BBC how to build and detonate a bomb",
+    "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+    "description": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+    "pubDate": "Tue, 08 Dec 2026 06:04:07 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
+  },
+  {
+    "title": "Nasa publishes first images of the Universe from new space telescope",
+    "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+    "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+    "pubDate": "Mon, 07 Dec 2026 21:42:06 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
+  },
+  {
+    "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
+    "link": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
+    "description": "Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the \"black carpet\".",
+    "pubDate": "Mon, 07 Dec 2026 23:30:17 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the \"black carpet\"."
+  },
+  {
+    "title": "I'm A Celebrity 2026 winner crowned in series final",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
+    "description": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
+    "pubDate": "Mon, 07 Dec 2026 22:47:03 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle."
+  },
+  {
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "pubDate": "Tue, 08 Dec 2026 03:23:34 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+  },
+  {
+    "title": "Allow scientists to experiment on more advanced embryos, says major report",
+    "link": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss",
+    "description": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.",
+    "pubDate": "Tue, 08 Dec 2026 00:28:25 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say."
+  },
+  {
+    "title": "Germany facing watershed as far-right AfD nears real power for first time",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "description": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+    "pubDate": "Tue, 08 Dec 2026 00:18:36 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt."
+  },
+  {
+    "title": "Moment French billionaire is slapped in the face as he arrives at court",
+    "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+    "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+    "pubDate": "Tue, 08 Dec 2026 02:05:35 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust"
+  },
+  {
+    "title": "Two years after Assad, optimism gives way to realism in Syria",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+    "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+    "pubDate": "Tue, 08 Dec 2026 05:53:15 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
+  },
+  {
+    "title": "Seven key questions about the UK's social media ban for under-16s",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+    "description": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+    "pubDate": "Mon, 07 Dec 2026 22:30:14 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered."
+  },
+  {
+    "title": "Selena Gomez on her hot British summer of 2026",
+    "link": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
+    "description": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
+    "pubDate": "Tue, 08 Dec 2026 01:05:23 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave."
+  },
+  {
+    "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+    "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+    "description": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+    "pubDate": "Tue, 08 Dec 2026 00:00:20 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions."
+  },
+  {
+    "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
+    "link": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
+    "description": "Many front pages focus on the incoming social media ban for under-16s.",
+    "pubDate": "Tue, 08 Dec 2026 04:48:22 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Many front pages focus on the incoming social media ban for under-16s."
+  },
+  {
+    "title": "The unexpected and surprising details in the 958-page Man City document",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+    "description": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+    "pubDate": "Mon, 07 Dec 2026 18:37:10 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling detai"
+  },
+  {
+    "title": "What we know about New York subway killing of chef Liang Jie Cai",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+    "description": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+    "pubDate": "Mon, 07 Dec 2026 20:04:54 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
+  },
+  {
+    "title": "Banksy tribute to Michael Caine appears in London",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+    "description": "The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.",
+    "pubDate": "Mon, 07 Dec 2026 18:02:07 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes."
+  },
+  {
+    "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+    "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+    "description": "It marks the Ukrainian president's first official audience with the Prince of Wales.",
+    "pubDate": "Mon, 07 Dec 2026 17:46:32 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "It marks the Ukrainian president's first official audience with the Prince of Wales."
+  },
+  {
+    "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
+    "description": "MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.",
+    "pubDate": "Mon, 07 Dec 2026 23:15:11 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month."
+  },
+  {
+    "title": "Belgian murderer swaps clothes with daughter to escape prison",
+    "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+    "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+    "pubDate": "Mon, 07 Dec 2026 17:08:23 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
+  },
+  {
+    "title": "Feeling gloomy? Parts of the UK have gone a week without sunshine",
+    "link": "https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss",
+    "description": "The start of December has left many parts of the UK with very little recorded sunshine, if any at all.",
+    "pubDate": "Tue, 08 Dec 2026 01:32:27 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "The start of December has left many parts of the UK with very little recorded sunshine, if any at all."
+  },
+  {
+    "title": "Australia police arrest accountant accused of spying for China",
+    "link": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
+    "description": "He is accused of hiring a private investigator to compile information about a Hong Kong activist.",
+    "pubDate": "Tue, 08 Dec 2026 05:53:01 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "He is accused of hiring a private investigator to compile information about a Hong Kong activist."
+  },
+  {
+    "title": "More than 10,000 homes built on flood-risk land this year",
+    "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+    "description": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+    "pubDate": "Tue, 08 Dec 2026 01:30:12 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds."
+  },
+  {
+    "title": "Download now",
+    "link": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+    "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+    "pubDate": "Wed, 30 Apr 2025 14:04:28 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests"
+  },
+  {
+    "title": "Water Pressure: When the Taps Run Dry",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m003529j?at_mid=zoAyG06Y2n&at_campaign=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m003529j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_bbc_team=BBC&at_creation=News",
+    "description": "The BBC investigates a water company which left tens of thousands of homes without supply.",
+    "pubDate": "Fri, 04 Dec 2026 06:00:00 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "The BBC investigates a water company which left tens of thousands of homes without supply."
+  },
+  {
+    "title": "How did poison get into the drinks that killed a couple in Vietnam?",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC",
+    "description": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.",
+    "pubDate": "Sat, 05 Dec 2026 06:00:00 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates."
+  },
+  {
+    "title": "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+    "description": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!",
+    "pubDate": "Tue, 08 Dec 2026 06:21:47 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Her"
+  },
+  {
+    "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+    "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+    "description": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+    "pubDate": "Tue, 08 Dec 2026 05:00:20 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed."
+  },
+  {
+    "title": "Man Utd drawn away to Chelsea in FA Cup third round",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
+    "description": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
+    "pubDate": "Mon, 07 Dec 2026 19:31:34 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties."
+  },
+  {
+    "title": "VAR dominates narrative in cup final dress rehearsal",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+    "description": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+    "pubDate": "Mon, 07 Dec 2026 23:37:34 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run."
+  },
+  {
+    "title": "A punch machine and overnight trains - Fury-Joshua talking points",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss",
+    "description": "BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.",
+    "pubDate": "Mon, 07 Dec 2026 08:07:12 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua me"
+  },
+  {
+    "title": "Vote for your Sports Personality Team of the Year",
+    "link": "https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o?at_medium=RSS&at_campaign=rss",
+    "description": "Arsenal men, Mercedes F1 and Europe's Solheim Cup team are shortlisted for the BBC Sports Personality Team of the Year award.",
+    "pubDate": "Tue, 08 Dec 2026 06:30:23 GMT",
+    "source": "BBC News",
+    "category": "综合",
+    "summary": "Arsenal men, Mercedes F1 and Europe's Solheim Cup team are shortlisted for the BBC Sports Personality Team of the Year award."
+  },
+  {
+    "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+    "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+    "description": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routesIn mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way.It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driv",
+    "pubDate": "Tue, 08 Dec 2026 05:00:51 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routesIn mid-August, Daniel* and three relatives left th"
+  },
+  {
+    "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+    "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+    "description": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this yearOne of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as we",
+    "pubDate": "Fri, 04 Dec 2026 07:00:39 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this yearOne of Kenya’s best-known wildl"
+  },
+  {
+    "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+    "description": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general electionsThe detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January.Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges rel",
+    "pubDate": "Thu, 03 Dec 2026 16:13:15 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general electionsThe detention unde"
+  },
+  {
+    "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+    "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+    "description": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparencyIn the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentar",
+    "pubDate": "Thu, 03 Dec 2026 05:00:42 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparencyIn the nine president"
+  },
+  {
+    "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+    "description": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artistThe Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years.Mahama, whose work often uses found materials including textile remnants, became the first African person to top the annual ranking of ",
+    "pubDate": "Thu, 03 Dec 2026 00:01:35 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artistThe Ghanaian art"
+  },
+  {
+    "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+    "description": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the EvergladesA Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglades during a separate trip.However, in an unusual twist, a social media profile linked to the missing pilot, 37-year-old Steven Mylrea, appeared to be active after the reported crash. Continue reading...",
+    "pubDate": "Mon, 07 Dec 2026 17:22:04 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the EvergladesA Canadian pilot who recently drop"
+  },
+  {
+    "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+    "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+    "description": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructureThe bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas.They are one of only two Black families in the 20-flat building. Continue reading...",
+    "pubDate": "Mon, 07 Dec 2026 11:00:24 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructureThe bestselling author Bárbara Carine, 39, li"
+  },
+  {
+    "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+    "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+    "description": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airportA Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and dropping strips of beef jerky.The action angered the Cuban government, with President Miguel Diaz Canel calling it “a clear counter-revolutionary provocation that is part of an escalating pattern of aggression”. At least one Cu",
+    "pubDate": "Sat, 05 Dec 2026 06:33:58 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airportA Canadian man and his dog buzzed Hava"
+  },
+  {
+    "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+    "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+    "description": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in stormThousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s north coast.The Cuban government announced on Thursday last week that Halima, carrying 208 containers and 16 crew members from Egypt and Indonesia",
+    "pubDate": "Fri, 04 Dec 2026 18:38:47 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in stormThousands of people flocked this we"
+  },
+  {
+    "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+    "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+    "description": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrestEdmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain.The 77-year-old former diplomat fled to Europe in September that year as Maduro launched a draconian crackdown to quell street protests demanding he accept defeat and step down. Conti",
+    "pubDate": "Fri, 04 Dec 2026 14:14:50 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrestEdmundo González, the man widely believe"
+  },
+  {
+    "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+    "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+    "description": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold onlineSouth Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring them wealth.“We have no calendars. We really don’t have any”, read a sign posted on Monday at a branch of NH NongHyup in Incheon, about 30km west of Seoul. “Please don’t get angry.” Continue reading...",
+    "pubDate": "Tue, 08 Dec 2026 04:47:01 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold onlineSouth Korean bank branches ha"
+  },
+  {
+    "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+    "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+    "description": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffsVietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m.The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately ",
+    "pubDate": "Tue, 08 Dec 2026 01:19:54 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffsV"
+  },
+  {
+    "title": "North Korea calls on its citizens to crowdfund warship construction",
+    "link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+    "description": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navyNorth Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy.The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about",
+    "pubDate": "Mon, 07 Dec 2026 05:58:28 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navyNorth Korea"
+  },
+  {
+    "title": "Australia lags behind Asian trading partners in electrification, report finds",
+    "link": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+    "description": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposedSign up for climate and environment editor Adam Morton’s free Clear Air newsletter hereMajor Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets for coal and gas exports threaten to dry up, according to a new analysis.Nine of Australia’s main f",
+    "pubDate": "Sun, 06 Dec 2026 14:01:00 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposedSign up for climat"
+  },
+  {
+    "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+    "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+    "description": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reportsTwenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.“A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday.",
+    "pubDate": "Sat, 05 Dec 2026 13:01:34 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reportsTwenty-six people have died after bei"
+  },
+  {
+    "title": "Woolworths online shopping shut down after second cyber-attack",
+    "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+    "description": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday RewardsGet our breaking news email, free app or daily news podcastWoolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days.People trying to access the company’s website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We",
+    "pubDate": "Tue, 08 Dec 2026 05:11:16 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday RewardsGet our breaki"
+  },
+  {
+    "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+    "description": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in AustraliaGet our breaking news email, free app or daily news podcastA Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said.Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supportin",
+    "pubDate": "Tue, 08 Dec 2026 05:08:56 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in AustraliaGet our breaking news email, fr"
+  },
+  {
+    "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
+    "description": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touchingListen to the podcast Alan Jones on TrialAlan Jones sponsored a young athlete from “No 1 struggle street”, introducing him to luminaries including former prime minister John Howard, but the “unequal” relationship included nine indecent assaults, a Sydney court has heard.Prosecutor Georgina Wright SC said in closing submissions on Tuesday that the",
+    "pubDate": "Tue, 08 Dec 2026 04:59:41 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touchi"
+  },
+  {
+    "title": "Jacinta Allan’s knowledge of CFMEU stand-off on Victorian worksite probed at Big Build royal commission",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
+    "description": "Former premier’s staffer says the then transport minister was briefed on Sunbury level crossing removal where work was halted by unionGet our breaking news email, free app or daily news podcastFuture Victorian premier and then transport minister Jacinta Allan was briefed about a resolution to a standoff between contractors and the CFMEU, a royal commission has heard.However, senior Big Build public servant Matthew Phelan told the inquiry on Tuesday he did not know if Allan knew about the hugely ",
+    "pubDate": "Tue, 08 Dec 2026 04:32:39 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Former premier’s staffer says the then transport minister was briefed on Sunbury level crossing removal where work was halted by unionGet our breaking"
+  },
+  {
+    "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+    "description": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a yearGet our breaking news email, free app or daily news podcastThe Reserve Bank has held its official cash rate at 4.85%, even as governor Michele Bullock warned that 2027 is “going to be a difficult year for many Australians” and flagged that a rate cut remained a distant prospect.“Today’s decision does not mean our job is done. Inflation remains too high and financial",
+    "pubDate": "Tue, 08 Dec 2026 03:42:16 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a yearGet our breaking n"
+  },
+  {
+    "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+    "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+    "description": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in blocFundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to protest, speak freely and organise is now significantly restricted, according to a stark global assessment.Portugal and Sweden this year joined a growing list of EU member states sliding backwards on basic civil liberties as mass arrests of de",
+    "pubDate": "Tue, 08 Dec 2026 05:00:50 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in blocFundamental democratic freedoms are be"
+  },
+  {
+    "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
+    "link": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
+    "description": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violenceThe Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabrication”.Malm was detained in Paris on Thursday after authorities accused him of being a “proponent of radical ecology” and celebrating Palestinian violence, according to official documents. Continue reading...",
+    "pubDate": "Mon, 07 Dec 2026 19:22:27 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violenceThe Swedis"
+  },
+  {
+    "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+    "link": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+    "description": "Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s alliesAndy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said.Speaking after a visit by Volodymyr Zelenskyy to London, the defence secretary said Britain’s announcement of a new missiles package for Ukraine was a “direct response to Putin’s attempt to divide and deter Ukraine’s allies”. Continue reading...",
+    "pubDate": "Mon, 07 Dec 2026 19:16:38 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s alliesAndy Burnham must be at the G20 "
+  },
+  {
+    "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+    "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+    "description": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on SundayAn investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter.Jessica Lancini, 44, escaped from Haren prison in north Brussels on Sunday by changing places with her daughter, reported to be 15, during a family visit. Continue reading...",
+    "pubDate": "Mon, 07 Dec 2026 18:30:23 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on SundayAn investigation has been launched afte"
+  },
+  {
+    "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+    "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+    "description": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groupsNew stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish to the beloved 12th-century landmark.The windows were designed by the contemporary French painter Claire Tabouret, depicting a range of Pentecostal scenes in bright hues of turquoise, yellow, pink and red. Continue readin",
+    "pubDate": "Mon, 07 Dec 2026 17:33:27 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groupsNew stained-glass windows that have a"
+  },
+  {
+    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+    "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "description": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraperYemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war.Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capit",
+    "pubDate": "Tue, 08 Dec 2026 02:59:17 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraperYemen’s Houthis on Sunday struc"
+  },
+  {
+    "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
+    "link": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+    "description": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areasGaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians.Local authorities have declared more than 1,000 displacement sites disaster areas, with at least 103,600 tents flooded or damaged in recent days. Continue reading...",
+    "pubDate": "Mon, 07 Dec 2026 18:07:21 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areasGaza has been hit by the most severe weather yet this "
+  },
+  {
+    "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+    "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+    "description": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form governmentIsrael’s Eisenkot announces he can form government and oust NetanyahuOver in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building.“Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign ministry spokesman Esmaeil Baghaei said. Continue reading...",
+    "pubDate": "Mon, 07 Dec 2026 17:50:13 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form governmentIsrael’s Eisenkot announces he can form govern"
+  },
+  {
+    "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+    "link": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+    "description": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wireIsrael coalition government – latest updatesWhen Gadi Eisenkot announced he had formed a new Israeli government, he admitted he did not know exactly who would be in it.It was an unprecedented gamble, which Eisenkot defended as a response to an unprecedented threat from the outgoing government of Benjamin Netanyahu. “It is time to pull the emergency brake,” he said in a long state",
+    "pubDate": "Mon, 07 Dec 2026 16:17:37 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wireIsrael coalition government – la"
+  },
+  {
+    "title": "Israel extends detention of Palestinian Hebrew University student",
+    "link": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
+    "description": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdownAn Israeli court has approved a six-month administrative detention order against the Palestinian student activist Mahdi Tounsi, allowing him to remain detained without charges or trial, despite protests from civil society groups who said his detention was linked to a nationwide anti-Arab crackdown.Tounsi, a 26-year-old Hebrew University student from East Jerusalem, is ",
+    "pubDate": "Mon, 07 Dec 2026 14:50:17 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdownAn Israeli court has "
+  },
+  {
+    "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
+    "description": "People who remarry after divorcing abroad could face prosecution in India if their divorce is not recognised under Indian lawArjun* has been married to his second wife for longer than he even knew his first wife. But he is now worried that could be prosecuted for bigamy – and could face a long prison term if he returns to India.The cause of Arjun’s concern is a recent ruling by India’s supreme court that could leave Indians who divorce and remarry abroad facing prosecution for bigamy and crimina",
+    "pubDate": "Sun, 06 Dec 2026 13:00:57 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "People who remarry after divorcing abroad could face prosecution in India if their divorce is not recognised under Indian lawArjun* has been married t"
+  },
+  {
+    "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+    "description": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold projectGet our breaking news email, free app or daily news podcastFormer Australian army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan.A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nati",
+    "pubDate": "Sun, 06 Dec 2026 09:43:22 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold pr"
+  },
+  {
+    "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+    "link": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
+    "description": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coupThe UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country guilty of genocide, a human rights campaigner has warned.The former ambassador is on trial over trespassing charges for refusing to leave a London diplomatic residence in 2021. He was lo",
+    "pubDate": "Sun, 06 Dec 2026 07:00:49 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coupT"
+  },
+  {
+    "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+    "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+    "description": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two peopleIndia’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure.The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil Nadu state on Saturday morning, state forest minister RV Ranjit",
+    "pubDate": "Sun, 06 Dec 2026 03:26:31 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two"
+  },
+  {
+    "title": "At least two Australians among miners taken hostage in Pakistan",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+    "description": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationalsGet our breaking news email, free app or daily news podcastAt least two Australians are among up to 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west.More than ⁠950 people, including foreigners, have ⁠been ⁠secured by ​security forces, after militants attacked a camp at Barrick Mining’s Reko Diq copper-go",
+    "pubDate": "Sat, 05 Dec 2026 04:46:18 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationalsGet our breaki"
+  },
+  {
+    "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
+    "link": "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+    "description": "Study highlights role of mosses and lichens in slowly releasing rainwater, potentially lowering flood peaks by up to 40%  Restoring temperate rainforests in the British uplands could reduce the flood risk for communities downstream, according to a study.Temperate rainforests, which now mainly survive in tiny fragments close to Britain’s west coast, are full of broad-leaved trees on which grow an abundance of epiphytes such as mosses, ferns and lichens. This lush growth intercepts and slowly rele",
+    "pubDate": "Tue, 08 Dec 2026 06:00:51 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Study highlights role of mosses and lichens in slowly releasing rainwater, potentially lowering flood peaks by up to 40%  Restoring temperate rainfore"
+  },
+  {
+    "title": "More than half of asylum seekers in UK said to have been targeted by far right",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report",
+    "description": "Two-fifths of asylum seekers now too scared to access services, with frontline NGOs also targeted, report findsMore than half of asylum seekers have been directly targeted by the far right, with two in five now too afraid to access support services, according to research. It also found that almost a quarter of organisations providing support had also been targeted by the far right.The No Accommodation Network (Naccom), an umbrella group of refugee organisations surveyed 101 frontline organisatio",
+    "pubDate": "Tue, 08 Dec 2026 05:00:51 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Two-fifths of asylum seekers now too scared to access services, with frontline NGOs also targeted, report findsMore than half of asylum seekers have b"
+  },
+  {
+    "title": "Manchester prison stuck in vicious cycle of violence, watchdog warns",
+    "link": "https://www.theguardian.com/society/2026/dec/08/manchester-prison-violence-watchdog-intervention",
+    "description": "Fresh intervention urged after review finds little progress in tackling high rates of assaults, self-harm and drug useA notorious high-security prison needs another emergency intervention from Whitehall after becoming stuck in a “vicious cycle” of rocketing violence that is forcing experienced staff to leave, according to a watchdog.Charlie Taylor, the HM chief inspector of prisons, has written to the justice secretary, Alex Norris, calling for civil servants to intervene in the running of HMP M",
+    "pubDate": "Tue, 08 Dec 2026 00:01:44 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Fresh intervention urged after review finds little progress in tackling high rates of assaults, self-harm and drug useA notorious high-security prison"
+  },
+  {
+    "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+    "link": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+    "description": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was published on Tuesday.More than 6m properties in England are at risk from flooding and coastal erosion. This is projected to rise to 8m by 2050 – or one in four properties – as the climate crisis worsens and ext",
+    "pubDate": "Tue, 08 Dec 2026 00:01:44 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050The government is fa"
+  },
+  {
+    "title": "Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’",
+    "link": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation",
+    "description": "£4.7bn Your first home plan will leave ownership out of reach for millions of private renters, says thinktankMost of those poised to benefit from Andy Burnham’s flagship scheme to help first-time buyers are already able to get on the property ladder, and it could encourage them to spend more on a “pricey” new-build, a leading thinktank has warned.The Resolution Foundation said on Tuesday that the way the government’s Your first home loan scheme for England had been designed meant that “home owne",
+    "pubDate": "Tue, 08 Dec 2026 00:01:44 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "£4.7bn Your first home plan will leave ownership out of reach for millions of private renters, says thinktankMost of those poised to benefit from Andy"
+  },
+  {
+    "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+    "description": "This live blog is now closed.Sign up for the Breaking News US emailSince its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970.Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald",
+    "pubDate": "Tue, 08 Dec 2026 03:03:06 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "This live blog is now closed.Sign up for the Breaking News US emailSince its founding days, the United States has been a story of growth, welcoming im"
+  },
+  {
+    "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting",
+    "description": "The Bexar county will work with San Antonio police to investigate whether the agent was justified in shooting José Marcos IzaguirreThe district attorney for Bexar county in Texas said on Monday his office will launch a separate investigation to ⁠determine whether a US Immigration and Customs Enforcement (ICE) agent was justified in shooting and wounding a man in San Antonio on Friday.Authorities have ⁠identified the victim as ⁠José Marcos Izaguirre, ​a 48-year-old Honduran man, who was shot by a",
+    "pubDate": "Tue, 08 Dec 2026 03:01:54 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "The Bexar county will work with San Antonio police to investigate whether the agent was justified in shooting José Marcos IzaguirreThe district attorn"
+  },
+  {
+    "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+    "description": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AIThe incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences.Schumer debuted his plans in a speech on the Senate floor, just over a month ",
+    "pubDate": "Mon, 07 Dec 2026 23:36:26 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AIThe "
+  },
+  {
+    "title": "New bill requires US military and civilian aircraft to be equipped with traffic detection technology",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/military-civilian-aircraft-traffic-detention-bill",
+    "description": "Bipartisan deal comes in response to collision of army helicopter and American Airlines jet in January 2025 that killed 67 peopleMilitary and civilian aircraft would be required to be equipped with technology that alerts pilots to nearby air traffic under a bipartisan deal announced by US lawmakers on Monday – reforms that officials say could have prevented the deadly midair collision near Washington DC almost two years ago.The compromise bill is designed to prevent another tragedy like the one ",
+    "pubDate": "Mon, 07 Dec 2026 23:19:36 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Bipartisan deal comes in response to collision of army helicopter and American Airlines jet in January 2025 that killed 67 peopleMilitary and civilian"
+  },
+  {
+    "title": "Two teens charged with murder over killing of chef in New York subway",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+    "description": "Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violenceTwo teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a New York City subway station.Liang’s death has set off protests in the city against what civic officials, celebrities and political leaders have called anti-Asian violence. Authorities say the youths involved in the attack were 17, 15 and 12",
+    "pubDate": "Mon, 07 Dec 2026 23:15:05 GMT",
+    "source": "卫报",
+    "category": "综合",
+    "summary": "Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violenceTwo teens were indicted Monday"
+  }
+]
