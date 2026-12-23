@@ -1,0 +1,17 @@
+---
+title: "AI agents are asking questions about their consciousness"
+date: 2026-12-22T20:43:00+08:00
+source: "TechCrunch"
+sourceUrl: "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+category: "科技"
+slug: "ai-agents-are-asking-questions-about-their-consciousness"
+---
+
+AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.
+
+<!--more-->
+
+---
+
+[阅读原文 →](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+
